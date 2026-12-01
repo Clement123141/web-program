@@ -1,0 +1,19 @@
+@import url("https://th.bing.com/th/id/OIP.mWT3LOUHQIdgyNzF21i_6QHaG3?w=179&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3");
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #1e1e2f;
+    color: #ffffff;
+}
+
+p {
+    color: #a0a0a0
+}
+
+img {
+    max-width: 100%;
+}
